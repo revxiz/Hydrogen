@@ -1,0 +1,18 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "dev.hydrogen.mc.mixin",
+	"compatibilityLevel": "${mixin_compat}",${refmap_line}
+	"plugin": "dev.hydrogen.mc.HydrogenMixinPlugin",
+	"mixins": [
+		"BiomeFastPathMixin",
+		"FastTrigMixin",
+		"HopperIdleMixin",
+		"MinecraftServerMixin",
+		"MobAiThrottleMixin",
+		"NbtStringDedupMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

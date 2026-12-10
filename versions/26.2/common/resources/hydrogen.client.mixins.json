@@ -1,0 +1,42 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "dev.hydrogen.mc.mixin",
+	"compatibilityLevel": "${mixin_compat}",${refmap_line}
+	"plugin": "dev.hydrogen.mc.HydrogenMixinPlugin",
+	"client": [
+		"AbstractTextureMixin",
+		"AnimateTickThrottleMixin",
+		"BlockEntityCullMixin",
+		"ChannelAccessAccessor",
+		"ChunkMeshingPauseMixin",
+		"ClientCommandMixin",
+		"DebugOverlayMixin",
+		"DynamicSimDistanceMixin",
+		"EntityRendererCullMixin",
+		"EntityShadowCullMixin",
+		"GameRendererDrsMixin",
+		"GameRendererTimingMixin",
+		"HudKeyMixin",
+		"IdleFpsMixin",
+		"LeavesCullMixin",
+		"MainTargetAccessor",
+		"MinecraftFrameMixin",
+		"MiniHudMixin",
+		"ParticleAccessor",
+		"ParticleBudgetMixin",
+		"ParticleCullMixin",
+		"ParticleEngineAccessor",
+		"ParticleRenderMixin",
+		"RenderDistanceCapMixin",
+		"SectionTaskQueueMixin",
+		"SkyRendererTargetMixin",
+		"SoundEngineAccessor",
+		"SoundEngineGateMixin",
+		"TextureManagerAccessor",
+		"TextureManagerUseMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
